@@ -1,5 +1,6 @@
 # Ignore virtual environment and cache files
 venv/
 __pycache__/
-uploads/
+uploads/*
+downloads/*
 *.csv
